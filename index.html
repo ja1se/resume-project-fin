@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerold - Personal Portfolio</title>
+
+  <!-- PretendardStd Font -->
+  <script src="https://cdn.jsdelivr.net/npm/pretendard-std@1.3.9/subset.min.js"></script>
+  <!-- Font Awesome 7 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loading"><div class="spinner"></div></div>
+
+<!-- ===== HEADER ===== -->
+<header class="tj-header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo">
+        <img src="https://www.figma.com/api/mcp/asset/4073eb39-d723-4475-8ef5-d21b65ab24e8" alt="Gerold">
+      </a>
+      <ul class="header-nav" id="headerNav">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#counter">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolios</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#contact" class="btn btn-primary">Lets Talk &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="tj-hero" id="hero">
+  <div class="container" style="width:100%;max-width:100%;padding:0;">
+    <div class="hero-inner">
+      <div class="hero-content" style="padding-left:clamp(20px,4vw,80px);">
+        <div class="hero-greeting">
+          <img src="https://www.figma.com/api/mcp/asset/2f6a191b-dbf7-45a1-bd44-6be7b3a6cce5" alt="">
+          Hi There, I am Gerold
+        </div>
+        <h1 class="hero-title">Designs for the<br>Digital World</h1>
+        <p class="hero-desc">I break down complex user experience problems to create integrity focussed solutions that connect billions of people</p>
+        <a href="#" class="btn btn-primary hero-btn">
+          Download CV &nbsp;<i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-bg-ui">UI</div>
+        <img class="hero-img" src="https://www.figma.com/api/mcp/asset/e31f1ab0-f5ae-47e9-935c-53275cbee62c" alt="Gerold">
+        <div class="hero-fade-l"></div>
+        <div class="hero-shape-line">
+          <span class="hero-side-text">Become a Pro Designer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-wrap">
+    <button class="hero-scroll-btn" id="scrollDownBtn"></button>
+    <button class="hero-scroll-txt" id="scrollDownTxt">Scroll Down</button>
+  </div>
+</section>
+
+<!-- ===== MARQUEE 1 ===== -->
+<div class="tj-marquee" id="marquee">
+  <div class="mq-row-1">
+    <div class="mq-track">
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Development</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Webflow</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Branding</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Graphic Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Motion Graphic</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Development</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Webflow</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Branding</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Graphic Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Motion Graphic</span>
+    </div>
+  </div>
+  <div class="mq-row-2">
+    <div class="mq-track">
+      <span class="mq-item">Motion Graphic<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Graphic Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Branding<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Webflow<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Development<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Motion Graphic<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Graphic Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Branding<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Webflow<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Development<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== COUNTER ===== -->
+<section class="tj-counter" id="counter">
+  <div class="counter-blob"></div>
+  <img class="counter-blob-tl" src="https://www.figma.com/api/mcp/asset/ed1e23f5-7ed9-452e-aa7f-076f749ef313" alt="">
+  <img class="counter-blob-tr" src="https://www.figma.com/api/mcp/asset/b85d3433-e1b4-4bf4-80b4-a80e37c697b6" alt="">
+  <div class="container">
+    <div class="counter-hd gsap-fade">
+      <span class="section-label">Behind the Pixels</span>
+      <h2 class="section-title">Measuring Success</h2>
+    </div>
+    <div class="counter-grid">
+      <div class="counter-card gsap-fade"><div class="counter-num" data-target="14" data-suffix="+">0+</div><div class="counter-lbl">Years of Experience</div></div>
+      <div class="counter-card gsap-fade"><div class="counter-num" data-target="80" data-suffix="+">0+</div><div class="counter-lbl">Project Completed</div></div>
+      <div class="counter-card gsap-fade"><div class="counter-num" data-target="1.5" data-suffix="K">0K</div><div class="counter-lbl">5 Star Review</div></div>
+      <div class="counter-card gsap-fade"><div class="counter-num" data-target="200" data-suffix="">0</div><div class="counter-lbl">Happy Clients</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="tj-services" id="services">
+  <div class="container">
+    <div class="services-hd gsap-fade">
+      <span class="section-label">Behind the Pixels</span>
+      <h2 class="section-title">Measuring Success By Numbers</h2>
+    </div>
+    <ul class="svc-list">
+      <li class="svc-item active gsap-fade">
+        <div class="svc-hrow">
+          <span class="svc-num">01.</span>
+          <span class="svc-name">UI/UX Design</span>
+          <i class="fas fa-arrow-up-right svc-arrow"></i>
+        </div>
+        <div class="svc-body">
+          <div class="svc-body-inner">
+            <div>
+              <p class="svc-desc">Conducting qualitative and quantitative research to understand user needs, behaviors, and pain points. Utilizing methods such as surveys, interviews, and usability testing to actionable insights.</p>
+              <ul class="svc-tags">
+                <li>UI/UX Design</li>
+                <li>Research</li>
+                <li>Mobile &amp; Web App</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Learn More &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+            </div>
+            <div class="svc-img">
+              <img src="https://www.figma.com/api/mcp/asset/5aad776a-992b-49d1-9c85-ff04e4e272ac" alt="UI/UX Design">
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="svc-item gsap-fade">
+        <div class="svc-hrow">
+          <span class="svc-num">02.</span>
+          <span class="svc-name">Branding Design</span>
+          <i class="fas fa-arrow-up-right svc-arrow"></i>
+        </div>
+        <div class="svc-body">
+          <div class="svc-body-inner">
+            <div>
+              <p class="svc-desc">Creating comprehensive brand identities that resonate with target audiences. From logo design to complete visual systems, we craft memorable brand experiences that stand out.</p>
+              <ul class="svc-tags"><li>Brand Identity</li><li>Logo Design</li><li>Visual Systems</li></ul>
+              <a href="#" class="btn btn-primary">Learn More &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+            </div>
+            <div class="svc-img"><img src="https://www.figma.com/api/mcp/asset/5aad776a-992b-49d1-9c85-ff04e4e272ac" alt="Branding"></div>
+          </div>
+        </div>
+      </li>
+      <li class="svc-item gsap-fade">
+        <div class="svc-hrow">
+          <span class="svc-num">03.</span>
+          <span class="svc-name">UI Research</span>
+          <i class="fas fa-arrow-up-right svc-arrow"></i>
+        </div>
+        <div class="svc-body">
+          <div class="svc-body-inner">
+            <div>
+              <p class="svc-desc">Deep diving into user behavior analysis to understand how people interact with digital products. Using data-driven insights to continuously improve user experience.</p>
+              <ul class="svc-tags"><li>User Testing</li><li>Heatmap Analysis</li><li>A/B Testing</li></ul>
+              <a href="#" class="btn btn-primary">Learn More &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+            </div>
+            <div class="svc-img"><img src="https://www.figma.com/api/mcp/asset/5aad776a-992b-49d1-9c85-ff04e4e272ac" alt="UI Research"></div>
+          </div>
+        </div>
+      </li>
+      <li class="svc-item gsap-fade">
+        <div class="svc-hrow">
+          <span class="svc-num">04.</span>
+          <span class="svc-name">UX Modification</span>
+          <i class="fas fa-arrow-up-right svc-arrow"></i>
+        </div>
+        <div class="svc-body">
+          <div class="svc-body-inner">
+            <div>
+              <p class="svc-desc">Implementing insights from user research to optimize and improve existing user experiences. Making data-backed decisions to enhance product usability and satisfaction.</p>
+              <ul class="svc-tags"><li>UX Audit</li><li>Redesign</li><li>Optimization</li></ul>
+              <a href="#" class="btn btn-primary">Learn More &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+            </div>
+            <div class="svc-img"><img src="https://www.figma.com/api/mcp/asset/5aad776a-992b-49d1-9c85-ff04e4e272ac" alt="UX Modification"></div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section class="tj-portfolio" id="portfolio">
+  <div class="container">
+    <div class="portfolio-hd">
+      <div class="gsap-fade">
+        <span class="section-label">Behind the Pixels</span>
+        <h2 class="section-title">My Experience, Education<br>Skills &amp; Awards</h2>
+      </div>
+      <a href="#" class="btn btn-primary gsap-fade" style="flex-shrink:0;">Explore More &nbsp;<i class="fas fa-arrow-up-right"></i></a>
+    </div>
+    <div class="portfolio-slider">
+      <div class="portfolio-track" id="portfolioTrack">
+        <div class="portfolio-slide">
+          <div class="portfolio-img"><img src="https://www.figma.com/api/mcp/asset/64ae955d-8d34-498a-9ee3-f8ab9382555f" alt="Deloitte"></div>
+          <div class="portfolio-info">
+            <div><div class="portfolio-title">Deloitte</div><div class="portfolio-desc">Project was about precision and information.</div></div>
+            <a href="#" class="portfolio-link"><i class="fas fa-arrow-up-right"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-slide">
+          <div class="portfolio-img"><img src="https://www.figma.com/api/mcp/asset/4a356d4b-c79d-4f9f-8160-7570dbce5256" alt="New Age"></div>
+          <div class="portfolio-info">
+            <div><div class="portfolio-title">New Age</div><div class="portfolio-desc">Project was about precision and information.</div></div>
+            <a href="#" class="portfolio-link"><i class="fas fa-arrow-up-right"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-slide">
+          <div class="portfolio-img"><img src="https://www.figma.com/api/mcp/asset/c1c69c65-4a27-41bc-9bd9-abb9cd093eec" alt="Sebastian"></div>
+          <div class="portfolio-info">
+            <div><div class="portfolio-title">Sebastian</div><div class="portfolio-desc">Project was about precision and information.</div></div>
+            <a href="#" class="portfolio-link"><i class="fas fa-arrow-up-right"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-slide">
+          <div class="portfolio-img"><img src="https://www.figma.com/api/mcp/asset/092bcfae-b8ae-450d-83cc-1d22b618eb60" alt="DStudio"></div>
+          <div class="portfolio-info">
+            <div><div class="portfolio-title">DStudio</div><div class="portfolio-desc">Project was about precision and information.</div></div>
+            <a href="#" class="portfolio-link"><i class="fas fa-arrow-up-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-dots" id="portfolioDots">
+      <div class="pdot active" data-i="0"></div>
+      <div class="pdot" data-i="1"></div>
+      <div class="pdot" data-i="2"></div>
+      <div class="pdot" data-i="3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE 2 ===== -->
+<div class="tj-marquee">
+  <div class="mq-row-1">
+    <div class="mq-track" style="animation-direction:reverse;">
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Development</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Webflow</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Branding</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Graphic Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Motion Graphic</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Development</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Webflow</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Branding</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Graphic Design</span>
+      <span class="mq-item"><img class="mq-icon" src="https://www.figma.com/api/mcp/asset/bb250e86-ab39-4653-beff-ba0c7548dfb8" alt="">Motion Graphic</span>
+    </div>
+  </div>
+  <div class="mq-row-2">
+    <div class="mq-track">
+      <span class="mq-item">Motion Graphic<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Graphic Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Branding<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Webflow<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Development<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Motion Graphic<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Graphic Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Branding<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Webflow<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Development<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+      <span class="mq-item">Design<img class="mq-star" src="https://www.figma.com/api/mcp/asset/6188026c-42e7-4d18-8261-35aaebc0d32a" alt=""></span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== RESUME ===== -->
+<section class="tj-resume" id="resume">
+  <div class="resume-blob"></div>
+  <div class="container">
+    <div class="resume-hd gsap-fade">
+      <span class="section-label">Behind the Pixels</span>
+      <h2 class="section-title">My Experience, Education<br>&amp; Awards</h2>
+    </div>
+    <div class="resume-tabs-wrap">
+      <div class="resume-tabs">
+        <button class="rtab active" data-panel="experiences">Experiences</button>
+        <button class="rtab" data-panel="education">Education</button>
+        <button class="rtab" data-panel="awards">Awards</button>
+      </div>
+    </div>
+
+    <div class="rpanel active" id="panel-experiences">
+      <div class="resume-item">
+        <div class="rlogo"><img src="https://www.figma.com/api/mcp/asset/36562a78-a623-4571-95d4-ec2ee2361f03" alt="VirtusLab"></div>
+        <div><div class="rpos">Senior Product Designer</div><div class="rco">VirtusLab</div><div class="rdesc">I'm winner of the world's most prestigious web design that has more-or-less normal awards in the fields.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2022 - 2023</div>
+      </div>
+      <div class="resume-item">
+        <div class="rlogo"><img src="https://www.figma.com/api/mcp/asset/ca205132-f686-4d75-9afc-6a50fa444486" alt="DesignStudio"></div>
+        <div><div class="rpos">Lead UI Designer</div><div class="rco">DesignStudio</div><div class="rdesc">I'm winner of the world's most prestigious web design that has more-or-less normal awards in the fields.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2020 - 2022</div>
+      </div>
+      <div class="resume-item">
+        <div class="rlogo"><img src="https://www.figma.com/api/mcp/asset/30e4f9ca-b4a2-413b-9d4e-d607f4d2078b" alt="TechCorp"></div>
+        <div><div class="rpos">UX / UI Designer</div><div class="rco">TechCorp</div><div class="rdesc">I'm winner of the world's most prestigious web design that has more-or-less normal awards in the fields.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2018 - 2020</div>
+      </div>
+    </div>
+
+    <div class="rpanel" id="panel-education">
+      <div class="resume-item">
+        <div class="rlogo icon-only"><i class="fas fa-graduation-cap"></i></div>
+        <div><div class="rpos">Bachelor of Design</div><div class="rco">Design University</div><div class="rdesc">Graduated with honors in Visual Communication and User Experience Design.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2014 - 2018</div>
+      </div>
+      <div class="resume-item">
+        <div class="rlogo icon-only"><i class="fas fa-certificate"></i></div>
+        <div><div class="rpos">UX Design Certification</div><div class="rco">Google</div><div class="rdesc">Completed professional UX design certification with specialization in human-centered design.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2019</div>
+      </div>
+    </div>
+
+    <div class="rpanel" id="panel-awards">
+      <div class="resume-item">
+        <div class="rlogo icon-only"><i class="fas fa-trophy"></i></div>
+        <div><div class="rpos">Best UI Design Award</div><div class="rco">Awwwards</div><div class="rdesc">Site of the Day recognition for outstanding user interface design and innovation.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2023</div>
+      </div>
+      <div class="resume-item">
+        <div class="rlogo icon-only"><i class="fas fa-medal"></i></div>
+        <div><div class="rpos">CSS Design Award</div><div class="rco">CSSDA</div><div class="rdesc">Special Kudos for innovative CSS animations and interactive design solutions.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2022</div>
+      </div>
+      <div class="resume-item">
+        <div class="rlogo icon-only"><i class="fas fa-star"></i></div>
+        <div><div class="rpos">Design Excellence</div><div class="rco">Behance</div><div class="rdesc">Featured project recognition for outstanding portfolio work in digital design.</div></div>
+        <div class="rdate"><i class="far fa-calendar-alt"></i>2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOOLS ===== -->
+<section class="tj-tools" id="tools">
+  <div class="container">
+    <div class="tools-hd gsap-fade">
+      <span class="section-label">MY Awards</span>
+      <h2 class="section-title">The Tools and Techniques</h2>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-card gsap-fade">
+        <div class="tool-icon"><img src="https://www.figma.com/api/mcp/asset/864ad3d1-b55b-42b2-a0db-994b320263e4" alt="Figma"></div>
+        <div class="tool-name">Figma</div>
+        <div class="tool-desc">I have had the opportunity to work on several projects.</div>
+        <div class="tool-pct">75%</div>
+        <div class="tool-bar"><div class="tool-fill" data-w="75"></div></div>
+      </div>
+      <div class="tool-card gsap-fade">
+        <div class="tool-icon"><img src="https://www.figma.com/api/mcp/asset/63682728-f950-47c9-918d-e3b90802093f" alt="Sketch"></div>
+        <div class="tool-name">Sketch</div>
+        <div class="tool-desc">I have had the opportunity to work on several projects.</div>
+        <div class="tool-pct">75%</div>
+        <div class="tool-bar"><div class="tool-fill" data-w="75"></div></div>
+      </div>
+      <div class="tool-card gsap-fade">
+        <div class="tool-icon"><img src="https://www.figma.com/api/mcp/asset/9144bfbd-b960-40dc-9e2f-086b364bd4e2" alt="XD"></div>
+        <div class="tool-name">XD</div>
+        <div class="tool-desc">I have had the opportunity to work on several projects.</div>
+        <div class="tool-pct">75%</div>
+        <div class="tool-bar"><div class="tool-fill" data-w="75"></div></div>
+      </div>
+      <div class="tool-card gsap-fade">
+        <div class="tool-icon"><img src="https://www.figma.com/api/mcp/asset/536e33d3-b531-47ba-938e-6aee35daf4d6" alt="WordPress"></div>
+        <div class="tool-name">WordPress</div>
+        <div class="tool-desc">I have had the opportunity to work on several projects.</div>
+        <div class="tool-pct">75%</div>
+        <div class="tool-bar"><div class="tool-fill" data-w="75"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="tj-contact" id="contact">
+  <div class="contact-blob"></div>
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="contact-hd gsap-fade">
+          <span class="section-label">Behind the Pixels</span>
+          <h2 class="section-title">Let's Get In Touch</h2>
+        </div>
+        <p class="contact-intro gsap-fade">I design and code beautifully simple things and I love what I do. Just simple like that!</p>
+        <ul class="cinfo-list gsap-fade">
+          <li class="cinfo-item">
+            <div class="cinfo-icon"><i class="fas fa-phone"></i></div>
+            <div><div class="cinfo-ttl">Phone</div><div class="cinfo-val">+01 123 654 8096</div></div>
+          </li>
+          <li class="cinfo-item">
+            <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+            <div><div class="cinfo-ttl">Email</div><div class="cinfo-val">gerolddesign@mail.com</div></div>
+          </li>
+          <li class="cinfo-item">
+            <div class="cinfo-icon"><i class="fas fa-location-dot"></i></div>
+            <div><div class="cinfo-ttl">Address</div><div class="cinfo-val">Warne Park Street Pine,<br>FL 33157, New York</div></div>
+          </li>
+        </ul>
+      </div>
+      <div class="cform-box gsap-fade">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-grp"><label class="form-lbl">First Name*</label><input type="text" class="form-ctrl" placeholder="Enter First Name"></div>
+            <div class="form-grp"><label class="form-lbl">Last Name*</label><input type="text" class="form-ctrl" placeholder="Enter Last Name"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-grp"><label class="form-lbl">Email*</label><input type="email" class="form-ctrl" placeholder="Enter your Email"></div>
+            <div class="form-grp"><label class="form-lbl">Phone*</label><input type="tel" class="form-ctrl" placeholder="Enter Phone"></div>
+          </div>
+          <div class="form-grp" style="margin-bottom:24px;">
+            <label class="form-lbl">Message*</label>
+            <textarea class="form-ctrl" placeholder="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message &nbsp;<i class="fas fa-arrow-up-right"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="tj-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-row">
+          <img src="https://www.figma.com/api/mcp/asset/4073eb39-d723-4475-8ef5-d21b65ab24e8" alt="Gerold">
+          <span class="footer-brand-name">Gerold</span>
+        </div>
+        <p class="footer-about">I design and code beautifully simple things and I love what I do. Just simple like that!</p>
+        <div class="footer-socials">
+          <a href="#" class="fsoc"><i class="fab fa-behance"></i></a>
+          <a href="#" class="fsoc"><i class="fab fa-dribbble"></i></a>
+          <a href="#" class="fsoc"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="fsoc"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-ttl">Sitemap</h4>
+        <ul class="footer-links">
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#services">Service</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#tools">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-ttl">Contact</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:gerolddesign@mail.com">gerolddesign@mail.com</a></li>
+          <li><a href="tel:+011236548096">+01 123 654 8096</a></li>
+          <li><a href="tel:+011236548097">+01 123 654 8097</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-ttl">Socials</h4>
+        <ul class="footer-links">
+          <li><a href="#">Behance</a></li>
+          <li><a href="#">Dribbble</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2024 ThemeJunction. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
